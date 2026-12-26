@@ -1,1 +1,1 @@
-# aevum-usb-creator
+Application pour créer des clés USB bootables.
